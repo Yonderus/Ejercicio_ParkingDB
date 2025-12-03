@@ -87,36 +87,40 @@
             this.tsmiFiltrar});
             this.accionesToolStripMenuItem.Font = new System.Drawing.Font("MS Gothic", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.accionesToolStripMenuItem.Name = "accionesToolStripMenuItem";
-            this.accionesToolStripMenuItem.Size = new System.Drawing.Size(102, 21);
+            this.accionesToolStripMenuItem.Size = new System.Drawing.Size(102, 24);
             this.accionesToolStripMenuItem.Text = "Acciones";
             // 
             // tsmiAgregar
             // 
             this.tsmiAgregar.Image = ((System.Drawing.Image)(resources.GetObject("tsmiAgregar.Image")));
             this.tsmiAgregar.Name = "tsmiAgregar";
-            this.tsmiAgregar.Size = new System.Drawing.Size(170, 26);
+            this.tsmiAgregar.Size = new System.Drawing.Size(224, 26);
             this.tsmiAgregar.Text = "Agregar";
+            this.tsmiAgregar.Click += new System.EventHandler(this.tsmiAgregar_Click);
             // 
             // tsmiEditar
             // 
             this.tsmiEditar.Image = ((System.Drawing.Image)(resources.GetObject("tsmiEditar.Image")));
             this.tsmiEditar.Name = "tsmiEditar";
-            this.tsmiEditar.Size = new System.Drawing.Size(170, 26);
+            this.tsmiEditar.Size = new System.Drawing.Size(224, 26);
             this.tsmiEditar.Text = "Editar";
+            this.tsmiEditar.Click += new System.EventHandler(this.tsmiEditar_Click);
             // 
             // tsmiEliminar
             // 
             this.tsmiEliminar.Image = ((System.Drawing.Image)(resources.GetObject("tsmiEliminar.Image")));
             this.tsmiEliminar.Name = "tsmiEliminar";
-            this.tsmiEliminar.Size = new System.Drawing.Size(170, 26);
+            this.tsmiEliminar.Size = new System.Drawing.Size(224, 26);
             this.tsmiEliminar.Text = "Eliminar";
+            this.tsmiEliminar.Click += new System.EventHandler(this.tsmiEliminar_Click);
             // 
             // tsmiFiltrar
             // 
             this.tsmiFiltrar.Image = ((System.Drawing.Image)(resources.GetObject("tsmiFiltrar.Image")));
             this.tsmiFiltrar.Name = "tsmiFiltrar";
-            this.tsmiFiltrar.Size = new System.Drawing.Size(170, 26);
+            this.tsmiFiltrar.Size = new System.Drawing.Size(224, 26);
             this.tsmiFiltrar.Text = "Filtrar";
+            this.tsmiFiltrar.Click += new System.EventHandler(this.tsmiFiltrar_Click);
             // 
             // toolStrip1
             // 
@@ -141,6 +145,7 @@
             this.tlsbAgregar.Name = "tlsbAgregar";
             this.tlsbAgregar.Size = new System.Drawing.Size(29, 24);
             this.tlsbAgregar.Text = "Agregar";
+            this.tlsbAgregar.Click += new System.EventHandler(this.tlsbAgregar_Click);
             // 
             // tlsbEditar
             // 
@@ -150,6 +155,7 @@
             this.tlsbEditar.Name = "tlsbEditar";
             this.tlsbEditar.Size = new System.Drawing.Size(29, 24);
             this.tlsbEditar.Text = "Editar";
+            this.tlsbEditar.Click += new System.EventHandler(this.tlsbEditar_Click);
             // 
             // tlsbEliminar
             // 
@@ -159,6 +165,7 @@
             this.tlsbEliminar.Name = "tlsbEliminar";
             this.tlsbEliminar.Size = new System.Drawing.Size(29, 24);
             this.tlsbEliminar.Text = "Eliminar";
+            this.tlsbEliminar.Click += new System.EventHandler(this.tlsbEliminar_Click);
             // 
             // tlsbFiltrar
             // 
@@ -168,9 +175,11 @@
             this.tlsbFiltrar.Name = "tlsbFiltrar";
             this.tlsbFiltrar.Size = new System.Drawing.Size(29, 24);
             this.tlsbFiltrar.Text = "Filtrar";
+            this.tlsbFiltrar.Click += new System.EventHandler(this.tlsbFiltrar_Click);
             // 
             // dgvVehiculos
             // 
+            this.dgvVehiculos.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvVehiculos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvVehiculos.Location = new System.Drawing.Point(14, 128);
             this.dgvVehiculos.Name = "dgvVehiculos";

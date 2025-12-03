@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form_Tipo_Vehiculos));
             this.dgvTipoVehiculos = new System.Windows.Forms.DataGridView();
             this.lblTipoVehiculos = new System.Windows.Forms.Label();
@@ -56,9 +57,19 @@
             // 
             // dgvTipoVehiculos
             // 
+            this.dgvTipoVehiculos.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = System.Drawing.SystemColors.HotTrack;
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("MS Gothic", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle1.ForeColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.GradientActiveCaption;
+            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvTipoVehiculos.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
             this.dgvTipoVehiculos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvTipoVehiculos.Location = new System.Drawing.Point(266, 104);
             this.dgvTipoVehiculos.Name = "dgvTipoVehiculos";
+            this.dgvTipoVehiculos.ReadOnly = true;
             this.dgvTipoVehiculos.RowHeadersWidth = 51;
             this.dgvTipoVehiculos.RowTemplate.Height = 24;
             this.dgvTipoVehiculos.Size = new System.Drawing.Size(593, 369);

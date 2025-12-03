@@ -17,6 +17,9 @@ namespace Parking
             InitializeComponent();
         }
 
+        /*Configuramos los botones para que una vez se pulsen se abran los otros formularios 
+         * o en cambio en el de salir, que se cierre el principal
+         */
         private void btbTiposVehiculos_Click(object sender, EventArgs e)
         {
             var frm = new Form_Tipo_Vehiculos();
